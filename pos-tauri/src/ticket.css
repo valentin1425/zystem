@@ -1,0 +1,32 @@
+#ticket-impresion {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 5mm;
+  }
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  #ticket-impresion,
+  #ticket-impresion * {
+    visibility: visible !important;
+  }
+
+  #ticket-impresion {
+    display: block !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 72mm;
+    padding: 0;
+    color: #000;
+    background: #fff;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+}
